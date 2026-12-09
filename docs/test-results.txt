@@ -1,11 +1,10 @@
 ============================= test session starts =============================
 platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- E:\AI_JOB\doc-intel\.venv\Scripts\python.exe
-cachedir: .pytest_cache
-rootdir: E:\AI_JOB\doc-intel-lite
+rootdir: E:\AI_JOB\JachAI
 configfile: pytest.ini
 testpaths: tests
 plugins: anyio-4.16.0
-collecting ... collected 48 items
+collecting ... collected 49 items
 
 tests/test_api.py::test_upload_process_correct_and_search PASSED         [  2%]
 tests/test_api.py::test_fake_file_is_rejected_at_upload PASSED           [  4%]
@@ -18,30 +17,31 @@ tests/test_api.py::test_semantic_search_finds_meaning_not_just_words PASSED [ 16
 tests/test_api.py::test_cross_verify_finds_a_disagreement PASSED         [ 18%]
 tests/test_api.py::test_delete_removes_everything PASSED                 [ 20%]
 tests/test_files.py::test_ocr_reads_a_png_photo PASSED                   [ 22%]
-tests/test_files.py::test_ocr_reads_a_scanned_pdf PASSED                 [ 25%]
-tests/test_files.py::test_ocr_reads_every_page_of_a_tiff PASSED          [ 27%]
-tests/test_files.py::test_ocr_handles_a_poor_quality_scan PASSED         [ 29%]
-tests/test_files.py::test_xlsx_with_two_sheets_is_read PASSED            [ 31%]
-tests/test_files.py::test_old_xls_is_read PASSED                         [ 33%]
-tests/test_files.py::test_semicolon_csv_is_read PASSED                   [ 35%]
-tests/test_files.py::test_pdf_with_many_invoices_is_split PASSED         [ 37%]
-tests/test_files.py::test_corrupt_files_are_rejected[corrupt_fake.pdf] PASSED [ 39%]
-tests/test_files.py::test_corrupt_files_are_rejected[corrupt_truncated.pdf] PASSED [ 41%]
-tests/test_files.py::test_corrupt_files_are_rejected[corrupt_random.png] PASSED [ 43%]
-tests/test_files.py::test_corrupt_files_are_rejected[corrupt_empty.csv] PASSED [ 45%]
-tests/test_files.py::test_wrong_extension_is_rejected PASSED             [ 47%]
-tests/test_files.py::test_blank_scan_is_rejected PASSED                  [ 50%]
-tests/test_files.py::test_gemini_is_asked_when_rules_miss_fields PASSED  [ 52%]
-tests/test_files.py::test_gemini_is_not_asked_when_rules_are_enough PASSED [ 54%]
-tests/test_files.py::test_gemini_cannot_invent_values PASSED             [ 56%]
-tests/test_files.py::test_rules_result_is_kept_when_gemini_fails PASSED  [ 58%]
-tests/test_files.py::test_other_common_column_names_work_without_ai PASSED [ 60%]
-tests/test_files.py::test_gemini_maps_unknown_columns PASSED             [ 62%]
-tests/test_files.py::test_unknown_columns_without_ai_give_no_invoices PASSED [ 64%]
-tests/test_pipeline.py::test_fake_pdf_is_rejected PASSED                 [ 66%]
-tests/test_pipeline.py::test_empty_file_is_rejected PASSED               [ 68%]
-tests/test_pipeline.py::test_csv_with_title_row_is_read PASSED           [ 70%]
-tests/test_pipeline.py::test_digital_pdf_is_read_without_ocr PASSED      [ 72%]
+tests/test_files.py::test_ocr_reads_a_scanned_pdf PASSED                 [ 24%]
+tests/test_files.py::test_ocr_reads_every_page_of_a_tiff PASSED          [ 26%]
+tests/test_files.py::test_ocr_handles_a_poor_quality_scan PASSED         [ 28%]
+tests/test_files.py::test_xlsx_with_two_sheets_is_read PASSED            [ 30%]
+tests/test_files.py::test_old_xls_is_read PASSED                         [ 32%]
+tests/test_files.py::test_semicolon_csv_is_read PASSED                   [ 34%]
+tests/test_files.py::test_pdf_with_many_invoices_is_split PASSED         [ 36%]
+tests/test_files.py::test_corrupt_files_are_rejected[corrupt_fake.pdf] PASSED [ 38%]
+tests/test_files.py::test_corrupt_files_are_rejected[corrupt_truncated.pdf] PASSED [ 40%]
+tests/test_files.py::test_corrupt_files_are_rejected[corrupt_random.png] PASSED [ 42%]
+tests/test_files.py::test_corrupt_files_are_rejected[corrupt_empty.csv] PASSED [ 44%]
+tests/test_files.py::test_wrong_extension_is_rejected PASSED             [ 46%]
+tests/test_files.py::test_blank_scan_is_rejected PASSED                  [ 48%]
+tests/test_files.py::test_gemini_is_asked_when_rules_miss_fields PASSED  [ 51%]
+tests/test_files.py::test_gemini_is_not_asked_when_rules_are_enough PASSED [ 53%]
+tests/test_files.py::test_gemini_cannot_invent_values PASSED             [ 55%]
+tests/test_files.py::test_rules_result_is_kept_when_gemini_fails PASSED  [ 57%]
+tests/test_files.py::test_other_common_column_names_work_without_ai PASSED [ 59%]
+tests/test_files.py::test_gemini_maps_unknown_columns PASSED             [ 61%]
+tests/test_files.py::test_unknown_columns_without_ai_give_no_invoices PASSED [ 63%]
+tests/test_files.py::test_rules_read_a_two_column_layout_without_colons PASSED [ 65%]
+tests/test_pipeline.py::test_fake_pdf_is_rejected PASSED                 [ 67%]
+tests/test_pipeline.py::test_empty_file_is_rejected PASSED               [ 69%]
+tests/test_pipeline.py::test_csv_with_title_row_is_read PASSED           [ 71%]
+tests/test_pipeline.py::test_digital_pdf_is_read_without_ocr PASSED      [ 73%]
 tests/test_pipeline.py::test_to_number_handles_symbols_and_commas PASSED [ 75%]
 tests/test_pipeline.py::test_to_date_handles_several_styles PASSED       [ 77%]
 tests/test_pipeline.py::test_rules_extract_all_fields PASSED             [ 79%]
@@ -56,4 +56,4 @@ tests/test_pipeline.py::test_future_date_is_only_a_warning PASSED        [ 95%]
 tests/test_pipeline.py::test_duplicate_is_caught PASSED                  [ 97%]
 tests/test_pipeline.py::test_rounding_tolerance PASSED                   [100%]
 
-============================= 48 passed in 20.55s =============================
+============================= 49 passed in 22.31s =============================

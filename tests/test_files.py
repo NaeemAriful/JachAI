@@ -201,3 +201,30 @@ def test_unknown_columns_without_ai_give_no_invoices(tmp_path):
     path = tmp_path / "weird.xlsx"
     make_xlsx(path, [["Doc Ref", "Party", "Payable"], ["Z-9", "Acme Ltd", "75.50"]])
     assert extract(read_file(path)) == []  # nothing guessed
+
+
+# text as OCR reads a modern two-column invoice: no colons, and the right column
+# ("Invoice date", "Due date") is glued onto the left column's lines
+MODERN_LAYOUT = """ee ry 1200 Market St, Suite 400
+Northwind Studio cae inmoorocoaced Invoice # INV-1042
+BILL TO DETAILS
+Accounts Payable Invoice date Dec 1, 2026
+sorrese a Due date Dec 31, 2026
+Brand strategy workshop 1 $1,800.00 $1,800.00
+Image retouching 20 $15.00 $300.00
+Bank transfer (ACH), credit card, check Subtotal $3,750.00
+Notes Tax rate 8.5%
+Thank you for your business. Tax $302.81
+Total $3,865.31
+Balance due $3,865.31
+"""
+
+
+def test_rules_read_a_two_column_layout_without_colons():
+    invoice = extractor.extract_with_rules(MODERN_LAYOUT)
+    assert invoice.invoice_number == "INV-1042"
+    assert invoice.invoice_date == "2026-12-01"  # not the due date
+    assert invoice.customer_name == "Accounts Payable"  # right column cut off
+    assert invoice.supplier_name is None  # OCR junk on the first line is not a name
+    assert (invoice.subtotal, invoice.tax, invoice.total) == (3750.0, 302.81, 3865.31)  # "8.5%" is not the tax
+    assert len(invoice.line_items) == 2

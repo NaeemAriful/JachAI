@@ -192,29 +192,61 @@ def find(pattern, text):
     return None
 
 
+# an amount like "$3,865.31", "Tk200.35", "USD 135.00" (always 2 decimals, so "8.5%" is not an amount)
+AMOUNT = r"(?:[$€£৳₹]|[A-Za-z]{2,3}\.?)?\s?(-?[\d,]*\d\.\d\d)\b"
+
+# a date like 2025-04-25, 25/04/2025, 25 April 2025 or Dec 1, 2026
+DATE = r"(\d{4}-\d\d-\d\d|\d{1,2}[/.]\d{1,2}[/.]\d{4}|\d{1,2} [A-Za-z]{3,9} \d{4}|[A-Za-z]{3,9} \d{1,2}, \d{4})"
+
+# labels from the right-hand column that OCR glues onto the left column's line
+RIGHT_COLUMN_LABELS = r"\s+(?:Invoice|Date|Due|PO|Terms|Details|Phone|Email)\b"
+
+
+def find_amount(label, text):
+    # label then an amount, anywhere on a line, colon optional: "Total: 1,100.00" or "Total $3,865.31"
+    return to_number(find(rf"\b{label}\s*:?\s*{AMOUNT}", text))
+
+
+def looks_like_a_name(line):
+    # "Northwind Studio" yes; "ee ry 1200 Market St" or OCR junk no
+    words = line.split()
+    if not 1 <= len(words) <= 6 or re.search(r"\d", line):
+        return False
+    return all(len(w) >= 2 and re.fullmatch(r"[A-Za-z&.,'()-]+", w) for w in words)
+
+
 def extract_with_rules(text):
     invoice = Invoice()
     invoice.invoice_number = find_invoice_number(text)
-    invoice.invoice_date = to_date(find(r"Date:\s*(.+)$", text))
+    # "Invoice Date: 2025-04-25", "Date: ..." or "Invoice date Dec 1, 2026" - but not "Due date"
+    invoice.invoice_date = to_date(find(rf"(?<!due )\bdate\s*:?\s*{DATE}", text))
 
-    # supplier is after "From:", otherwise usually the first line
+    # supplier is after "From:", otherwise the first line - only if it looks like a name
     first_line = text.strip().splitlines()[0].strip()
     invoice.supplier_name = find(r"^From:\s*(.+)$", text)
-    if invoice.supplier_name is None and "invoice" not in first_line.lower():
+    if invoice.supplier_name is None and "invoice" not in first_line.lower() and looks_like_a_name(first_line):
         invoice.supplier_name = first_line
 
-    # customer is after "Customer:" or on the line below "Bill To:"
+    # customer is after "Customer:", or after "Bill To:" on the same line or the line below
     invoice.customer_name = find(r"^Customer:\s*(.+)$", text)
     if invoice.customer_name is None:
-        invoice.customer_name = find(r"^Bill To:\s*\n\s*(.+)$", text)
+        invoice.customer_name = find(r"\bBill(?:ed)? To:[ \t]*(\S.*)$", text)
+    if invoice.customer_name is None:
+        invoice.customer_name = find(r"\bBill(?:ed)? To\b:?.*\n\s*(.+)$", text)
+    if invoice.customer_name:
+        # cut off the right column, e.g. "Accounts Payable Invoice date Dec 1" -> "Accounts Payable"
+        invoice.customer_name = re.split(RIGHT_COLUMN_LABELS, invoice.customer_name)[0].strip() or None
 
-    invoice.subtotal = to_number(find(r"^Subtotal:\s*(.+)$", text))
-    invoice.tax = to_number(find(r"^(?:Tax|VAT):\s*(.+)$", text))
-    invoice.total = to_number(find(r"^Total(?: Due)?:\s*(.+)$", text))
+    invoice.subtotal = find_amount(r"Sub-?\s?total", text)
+    invoice.tax = find_amount(r"(?:Tax|VAT|GST)", text)
+    # "Total" / "Total Due" / "Grand Total", but not "Subtotal"; else "Balance due" / "Amount due"
+    invoice.total = find_amount(r"(?<!sub)(?<!sub-)(?<!sub )(?:Grand )?Total(?: Due)?", text)
+    if invoice.total is None:
+        invoice.total = find_amount(r"(?:Balance|Amount) Due", text)
     invoice.currency = to_currency(text)
 
-    # line item row: "Bandage roll   4   3.03   12.12"
-    line_pattern = r"^(.+?)\s+(\d+)\s+([\d,]+\.\d\d)\s+([\d,]+\.\d\d)$"
+    # line item row: "Bandage roll   4   3.03   12.12" (a currency sign before the prices is fine)
+    line_pattern = r"^(.+?)\s+(\d+)\s+[$€£৳₹]?([\d,]+\.\d\d)\s+[$€£৳₹]?([\d,]+\.\d\d)$"
     for match in re.finditer(line_pattern, text, re.MULTILINE):
         item = LineItem(
             description=match.group(1).strip(),
