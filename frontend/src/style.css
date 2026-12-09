@@ -140,3 +140,5 @@ summary { cursor: pointer; color: var(--muted); }
 td.num { white-space: nowrap; }
 td.error { max-width: 280px; overflow-wrap: anywhere; }
 .fields input { width: 100%; min-width: 0; }
+.notice { background: var(--warn-soft); color: var(--warn); padding: 10px 14px; border-radius: 8px; margin: 12px 0 0; }
+.notice.bad { background: var(--bad-soft); color: var(--bad); }

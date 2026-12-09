@@ -138,3 +138,17 @@ def test_delete_removes_everything(client):
     assert client.delete(f"/api/documents/{document_id}").status_code == 204
     assert client.get(f"/api/documents/{document_id}").status_code == 404
     assert client.get("/api/invoices").json() == []
+
+
+def test_sheet_without_invoices_says_why(client):
+    # sales figures, not invoices: no invoice-number column -> not a silent "completed"
+    sales = b"Month,Region,Units Sold,Sales Revenue\n2025-01,Central,1038,15628.61\n2025-02,North,990,14100.20\n"
+    response = client.post("/api/documents", files={"files": ("sales.csv", sales, "text/csv")})
+    document_id = response.json()["documents"][0]["id"]
+
+    assert wait_until_done(client, document_id) == "needs_review"
+    document = client.get(f"/api/documents/{document_id}").json()
+    assert document["invoices"] == []
+    assert "no invoice-number column" in document["error"]
+    assert "Region" in document["error"]
+    assert "2 rows in" in document["history"][-1]["details"]  # tells the user which columns it saw

@@ -147,7 +147,7 @@ python validator.py ..\eval\dataset\files\digital_003.pdf   # step 3: the checks
 ## Tests and evaluation
 
 ```powershell
-.venv\Scripts\python -m pytest -v            # 49 tests
+.venv\Scripts\python -m pytest -v            # 50 tests
 .venv\Scripts\python eval\run_eval.py        # writes eval\REPORT.md
 .venv\Scripts\python eval\big_pdf_test.py    # times a 1000-page PDF (add --scanned for OCR)
 .venv\Scripts\python eval\generate_dataset.py   # re-create the test files (optional)

@@ -24,6 +24,21 @@ def table_rows_as_pages(rows):
     return pages
 
 
+def no_invoice_reason(result):
+    # explain to the user why a readable file gave no invoices
+    if result["kind"] == "pages":
+        return "No invoice found: there is no invoice number in the text. Is this an invoice?"
+    columns = []
+    for row in result["rows"]:
+        for column in row:
+            if column != "_source" and column not in columns:
+                columns.append(column)
+    shown = ", ".join(str(c) for c in columns[:6])
+    if len(columns) > 6:
+        shown += ", ..."
+    return f"No invoices found: no invoice-number column (columns: {shown}). Is this an invoice list?"
+
+
 def invoices_already_in_database(except_document_id):
     # for the duplicate check
     stored = []
@@ -57,7 +72,8 @@ def process_document(document):
         # 3. extract + validate
         already_seen = invoices_already_in_database(document_id)
         any_needs_review = False
-        for extracted in extract(result):
+        invoices = extract(result)
+        for extracted in invoices:
             issues = validate(extracted["invoice"], already_seen)
             review = needs_review(issues)
             if review:
@@ -66,12 +82,18 @@ def process_document(document):
             already_seen.append(extracted["invoice"])  # catch duplicates inside the same file too
 
         # 4. done
+        note = None
+        if len(invoices) == 0:
+            # nothing that looks like an invoice - say why, instead of a silent "completed"
+            any_needs_review = True
+            note = no_invoice_reason(result)
         if any_needs_review:
             status = "needs_review"
         else:
             status = "completed"
         milliseconds = int((time.time() - started) * 1000)
-        database.set_status(document_id, status, page_count=len(pages), processing_ms=milliseconds)
+        unit = "pages" if result["kind"] == "pages" else "rows"
+        database.set_status(document_id, status, error=note, page_count=len(pages), processing_ms=milliseconds, unit=unit)
         print(f"[worker] {document['filename']}: {status} in {milliseconds} ms")
 
     except BadFile as error:

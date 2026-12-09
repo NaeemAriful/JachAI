@@ -178,15 +178,22 @@ function DocumentDetail({ id, onClose }) {
         <button onClick={reprocess}>Reprocess</button>
         <button className="danger" onClick={remove}>Delete</button>
       </div>
-      {doc.error && <p className="error">{doc.error}</p>}
+      {/* failed = red; otherwise it's a note, e.g. "no invoices found" */}
+      {doc.error && <p className={doc.status === 'failed' ? 'notice bad' : 'notice'}>{doc.error}</p>}
 
       <h3>Extracted invoices ({doc.invoices.length})</h3>
+      {doc.invoices.length === 0 && ['completed', 'needs_review'].includes(doc.status) && (
+        <p className="hint">No invoices were extracted from this file.</p>
+      )}
       {doc.invoices.map(invoice => <InvoiceCard key={invoice.id} invoice={invoice} />)}
 
-      <h3>Text read from the file</h3>
+      {/* spreadsheets have rows, not pages */}
+      <h3>{doc.pages[0]?.method === 'table' ? 'Rows read from the spreadsheet' : 'Text read from the file'}</h3>
       {doc.pages.map(page => (
         <details key={page.page}>
-          <summary>Page {page.page} (read by {page.method})</summary>
+          <summary>
+            {page.method === 'table' ? `Row ${page.page}` : `Page ${page.page} (read by ${page.method})`}
+          </summary>
           <pre>{page.text}</pre>
         </details>
       ))}

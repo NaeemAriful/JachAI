@@ -121,13 +121,15 @@ def add_document(filename, stored_path):
         (document_id, filename, str(stored_path), now()),
     )
     # always use ? (never f-strings in sql) -> no sql injection
+    # history in the same commit: otherwise a worker could log "processing" before "uploaded"
+    connection.execute("INSERT INTO history (document_id, event, details, created_at) VALUES (?, ?, ?, ?)",
+                       (document_id, "uploaded", filename, now()))
     connection.commit()
     connection.close()
-    add_history(document_id, "uploaded", filename)
     return document_id
 
 
-def set_status(document_id, status, error=None, page_count=None, processing_ms=None):
+def set_status(document_id, status, error=None, page_count=None, processing_ms=None, unit="pages"):
     connection = get_connection()
     connection.execute(
         "UPDATE documents SET status = ?, error = ?, page_count = ?, processing_ms = ? WHERE id = ?",
@@ -137,7 +139,9 @@ def set_status(document_id, status, error=None, page_count=None, processing_ms=N
     connection.close()
     details = error
     if processing_ms is not None:
-        details = f"{page_count} pages in {processing_ms} ms"
+        details = f"{page_count} {unit} in {processing_ms} ms"  # rows for spreadsheets
+        if error:
+            details += f" - {error}"
     add_history(document_id, status, details)
 
 
