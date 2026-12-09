@@ -1,0 +1,29 @@
+// Setup for GitHub Codespaces: a cloud computer that runs the whole app in the browser.
+// Click "Code -> Codespaces -> Create codespace on main" on GitHub (or the button in the README).
+{
+  "name": "JachAI One",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": { "version": "22" }
+  },
+
+  // runs once, when the codespace is created: install everything and build the page
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+
+  // runs every time the codespace opens: start the server in a terminal
+  "postAttachCommand": "bash .devcontainer/start.sh",
+
+  "forwardPorts": [8001],
+  "portsAttributes": {
+    "8001": { "label": "JachAI One", "onAutoForward": "openBrowser" }
+  },
+
+  // optional: add GEMINI_API_KEY as a Codespaces secret to use Gemini; without it the regex rules are used
+  "secrets": {
+    "GEMINI_API_KEY": { "description": "Optional. Free key from https://aistudio.google.com/apikey. Leave empty for rules-only mode." }
+  },
+
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python"] }
+  }
+}

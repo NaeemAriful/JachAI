@@ -2,6 +2,11 @@
 
 *"Jachai" (যাচাই) is Bangla for "verify": the app reads invoices and checks them before anyone pays.*
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/NaeemAriful/JachAI?quickstart=1)
+
+**Try it without installing anything:** click the button above (you need a GitHub account). GitHub builds a
+cloud computer with everything installed; the first start takes about 5 minutes, then the app opens in a new tab.
+
 Upload invoices in any format (digital or scanned PDF, photos, Excel, CSV). The system reads them,
 extracts the invoice data (regex rules first, Google Gemini when the rules miss fields), checks it for mistakes, stores it,
 and lets you search, review and cross-check it in a web page.
@@ -91,6 +96,17 @@ Every invoice records which method produced it (`rules`, `gemini`, `spreadsheet`
 
 Privacy note: on Gemini's free tier, Google may use the data to improve its products. For real
 financial documents, use the paid tier (or keep rules-only mode, which sends nothing anywhere).
+
+## Run in GitHub Codespaces (no install)
+
+1. Click **Open in GitHub Codespaces** at the top (or **Code → Codespaces → Create codespace on main**).
+2. Wait for the setup (Tesseract, Python packages, the web page and the search model are installed by `.devcontainer/setup.sh`).
+3. The server starts by itself (`.devcontainer/start.sh`) and the app opens in a new tab. If it doesn't,
+   open the **PORTS** tab and click the globe next to port **8001**.
+4. Upload files from `eval/dataset/files` or `samples/` (right-click → Download in the file list, then drag them onto the page).
+
+Without a key it runs in rules-only mode. To use Gemini, add `GEMINI_API_KEY` under
+GitHub → Settings → Codespaces → Secrets before creating the codespace.
 
 ## Run
 

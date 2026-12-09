@@ -7,3 +7,6 @@
 *.tiff binary
 *.xlsx binary
 *.xls  binary
+
+# shell scripts must keep Linux line endings or they fail in Codespaces
+*.sh text eol=lf
