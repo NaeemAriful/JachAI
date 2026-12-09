@@ -101,7 +101,7 @@ financial documents, use the paid tier (or keep rules-only mode, which sends not
 
 Runs the whole app in your browser on GitHub's computers. You only need a GitHub account.
 
-1. Click **Open in GitHub Codespaces** at the top of this page → **Create codespace**.
+1. Open https://codespaces.new/NaeemAriful/JachAI?quickstart=1 (or click the button at the top) → **Create codespace**.
 2. Wait about 5 minutes the first time while everything installs.
 3. When the terminal shows `Uvicorn running`, open the **PORTS** tab and click the 🌐 next to **8001**.
 
@@ -110,6 +110,13 @@ To test it, right-click a file in `eval/dataset/files` → **Download**, then dr
 **Not running?** (e.g. after reopening the codespace) type this in the terminal:
 
 ```bash
+bash .devcontainer/start.sh
+```
+
+**Update to the latest code** (only needed in a codespace you created earlier):
+
+```bash
+git pull
 bash .devcontainer/start.sh
 ```
 
