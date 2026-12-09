@@ -1,0 +1,3604 @@
+{
+  "digital_000.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01001",
+        "invoice_date": "2025-04-25",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 3819.93,
+        "tax": 763.99,
+        "total": 4583.92,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 8,
+            "unit_price": 32.81,
+            "amount": 262.48
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 4,
+            "unit_price": 3.03,
+            "amount": 12.12
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 3,
+            "unit_price": 5.95,
+            "amount": 17.85
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 1,
+            "unit_price": 8.66,
+            "amount": 8.66
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 17,
+            "unit_price": 204.28,
+            "amount": 3472.76
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 7,
+            "unit_price": 6.58,
+            "amount": 46.06
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_001.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01002",
+        "invoice_date": "2026-04-05",
+        "supplier_name": "Northwind Traders Inc",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 182.52,
+        "tax": 13.69,
+        "total": 196.21,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 1,
+            "unit_price": 64.15,
+            "amount": 64.15
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 14,
+            "unit_price": 5.02,
+            "amount": 70.28
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 7,
+            "unit_price": 6.87,
+            "amount": 48.09
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_002.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01003",
+        "invoice_date": "2025-04-10",
+        "supplier_name": "Green Leaf Foods",
+        "customer_name": "City Care Center",
+        "subtotal": 1582.59,
+        "tax": 316.52,
+        "total": 1899.11,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Laptop docking station",
+            "quantity": 9,
+            "unit_price": 162.64,
+            "amount": 1463.76
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 15,
+            "unit_price": 2.61,
+            "amount": 39.15
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 3,
+            "unit_price": 26.56,
+            "amount": 79.68
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_003.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01004",
+        "invoice_date": "2025-07-16",
+        "supplier_name": "Globex Logistics GmbH",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 398.32,
+        "tax": 0.0,
+        "total": 423.82,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 8,
+            "unit_price": 49.79,
+            "amount": 398.32
+          }
+        ],
+        "expected_errors": [
+          "TOTAL_MISMATCH"
+        ]
+      }
+    ]
+  },
+  "digital_004.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01005",
+        "invoice_date": "2026-04-10",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 820.08,
+        "tax": 41.0,
+        "total": 861.08,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Consulting hours",
+            "quantity": 12,
+            "unit_price": 56.76,
+            "amount": 681.12
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 3,
+            "unit_price": 46.32,
+            "amount": 138.96
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_005.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01006",
+        "invoice_date": "2026-04-19",
+        "supplier_name": "Globex Logistics GmbH",
+        "customer_name": "City Care Center",
+        "subtotal": 683.39,
+        "tax": 0.0,
+        "total": 683.39,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 18,
+            "unit_price": 24.88,
+            "amount": 447.84
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 2,
+            "unit_price": 58.32,
+            "amount": 116.64
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 11,
+            "unit_price": 10.81,
+            "amount": 118.91
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_006.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01007",
+        "invoice_date": "2026-05-27",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 5431.89,
+        "tax": 271.59,
+        "total": 5703.48,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 5,
+            "unit_price": 9.18,
+            "amount": 45.9
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 18,
+            "unit_price": 195.46,
+            "amount": 3518.28
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 19,
+            "unit_price": 2.29,
+            "amount": 43.51
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 13,
+            "unit_price": 122.58,
+            "amount": 1593.54
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 17,
+            "unit_price": 5.48,
+            "amount": 93.16
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 2,
+            "unit_price": 68.75,
+            "amount": 137.5
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_007.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01008",
+        "invoice_date": "2025-03-07",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 2640.6,
+        "tax": 264.06,
+        "total": 2904.66,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Laptop docking station",
+            "quantity": 15,
+            "unit_price": 137.62,
+            "amount": 2064.3
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 1,
+            "unit_price": 6.4,
+            "amount": 6.4
+          },
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 18,
+            "unit_price": 10.26,
+            "amount": 184.68
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 11,
+            "unit_price": 35.02,
+            "amount": 385.22
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_008.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01009",
+        "invoice_date": "2025-09-27",
+        "supplier_name": "Sunrise Medical Equipment",
+        "customer_name": "Metro General Hospital",
+        "subtotal": 816.67,
+        "tax": 40.83,
+        "total": 857.5,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 4,
+            "unit_price": 7.35,
+            "amount": 29.4
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 17,
+            "unit_price": 46.31,
+            "amount": 787.27
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_009.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01010",
+        "invoice_date": "2026-06-28",
+        "supplier_name": "Blue River Consulting",
+        "customer_name": "Metro General Hospital",
+        "subtotal": 7387.03,
+        "tax": 369.35,
+        "total": 7756.38,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting hours",
+            "quantity": 16,
+            "unit_price": 41.56,
+            "amount": 664.96
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 10,
+            "unit_price": 59.16,
+            "amount": 591.6
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 19,
+            "unit_price": 252.57,
+            "amount": 4798.83
+          },
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 16,
+            "unit_price": 10.71,
+            "amount": 171.36
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 18,
+            "unit_price": 64.46,
+            "amount": 1160.28
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_010.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01011",
+        "invoice_date": "2026-06-25",
+        "supplier_name": "Northwind Traders Inc",
+        "customer_name": "City Care Center",
+        "subtotal": 4422.13,
+        "tax": 220.86,
+        "total": 4642.99,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Wheelchair standard",
+            "quantity": 18,
+            "unit_price": 225.74,
+            "amount": 4068.32
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 7,
+            "unit_price": 3.14,
+            "amount": 21.98
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 12,
+            "unit_price": 23.14,
+            "amount": 277.68
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 15,
+            "unit_price": 3.61,
+            "amount": 54.15
+          }
+        ],
+        "expected_errors": [
+          "LINE_ITEM_MISMATCH"
+        ]
+      }
+    ]
+  },
+  "digital_011.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01012",
+        "invoice_date": "2026-07-22",
+        "supplier_name": "Green Leaf Foods",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 4690.34,
+        "tax": 703.55,
+        "total": 5393.89,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Wheelchair standard",
+            "quantity": 1,
+            "unit_price": 129.94,
+            "amount": 129.94
+          },
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 2,
+            "unit_price": 25.3,
+            "amount": 50.6
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 11,
+            "unit_price": 8.5,
+            "amount": 93.5
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 9,
+            "unit_price": 213.66,
+            "amount": 1922.94
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 18,
+            "unit_price": 138.52,
+            "amount": 2493.36
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_012.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01013",
+        "invoice_date": "2026-04-30",
+        "supplier_name": "Acme Industrial Supplies Ltd",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 1058.9,
+        "tax": 211.78,
+        "total": 1270.68,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 4,
+            "unit_price": 9.61,
+            "amount": 38.44
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 14,
+            "unit_price": 72.89,
+            "amount": 1020.46
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_013.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01014",
+        "invoice_date": "2026-02-17",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 1026.41,
+        "tax": 102.64,
+        "total": 1129.05,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Wheelchair standard",
+            "quantity": 7,
+            "unit_price": 146.63,
+            "amount": 1026.41
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_014.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01015",
+        "invoice_date": "2025-10-13",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "Care Guide Health Services",
+        "subtotal": 2112.9,
+        "tax": 422.58,
+        "total": 2535.48,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 3,
+            "unit_price": 142.04,
+            "amount": 426.12
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 18,
+            "unit_price": 93.71,
+            "amount": 1686.78
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_015.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01016",
+        "invoice_date": "2025-08-31",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 937.62,
+        "tax": 187.52,
+        "total": 1125.14,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 16,
+            "unit_price": 8.56,
+            "amount": 136.96
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 2,
+            "unit_price": 14.94,
+            "amount": 29.88
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 13,
+            "unit_price": 9.86,
+            "amount": 128.18
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 15,
+            "unit_price": 42.84,
+            "amount": 642.6
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_016.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01017",
+        "invoice_date": "2025-07-14",
+        "supplier_name": "Blue River Consulting",
+        "customer_name": "Metro General Hospital",
+        "subtotal": 342.25,
+        "tax": 51.34,
+        "total": 393.59,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 19,
+            "unit_price": 13.15,
+            "amount": 249.85
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 11,
+            "unit_price": 8.4,
+            "amount": 92.4
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_017.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": null,
+        "invoice_date": "2026-06-05",
+        "supplier_name": "Globex Logistics GmbH",
+        "customer_name": "Care Guide Health Services",
+        "subtotal": 1201.84,
+        "tax": 180.28,
+        "total": 1382.12,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 20,
+            "unit_price": 5.48,
+            "amount": 109.6
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 8,
+            "unit_price": 136.53,
+            "amount": 1092.24
+          }
+        ],
+        "expected_errors": [
+          "MISSING_FIELD"
+        ]
+      }
+    ]
+  },
+  "digital_018.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01019",
+        "invoice_date": "2025-03-25",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 6991.34,
+        "tax": 0.0,
+        "total": 6991.34,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Laptop docking station",
+            "quantity": 19,
+            "unit_price": 137.05,
+            "amount": 2603.95
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 7,
+            "unit_price": 48.44,
+            "amount": 339.08
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 8,
+            "unit_price": 61.25,
+            "amount": 490.0
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 10,
+            "unit_price": 5.37,
+            "amount": 53.7
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 3,
+            "unit_price": 30.42,
+            "amount": 91.26
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 19,
+            "unit_price": 179.65,
+            "amount": 3413.35
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "digital_019.pdf": {
+    "kind": "pdf_digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01020",
+        "invoice_date": "2025-09-29",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "Care Guide Health Services",
+        "subtotal": 186.62,
+        "tax": 37.32,
+        "total": 223.94,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 8,
+            "unit_price": 7.59,
+            "amount": 60.72
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 15,
+            "unit_price": 6.5,
+            "amount": 97.5
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 10,
+            "unit_price": 2.84,
+            "amount": 28.4
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "unseen_layout_000.pdf": {
+    "kind": "pdf_unseen_layout",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01021",
+        "invoice_date": "2025-11-03",
+        "supplier_name": "Green Leaf Foods",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 251.02,
+        "tax": 18.83,
+        "total": 269.85,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 4,
+            "unit_price": 56.14,
+            "amount": 224.56
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 18,
+            "unit_price": 1.47,
+            "amount": 26.46
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "unseen_layout_001.pdf": {
+    "kind": "pdf_unseen_layout",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01022",
+        "invoice_date": "2025-07-28",
+        "supplier_name": "Delta Packaging Co",
+        "customer_name": "Care Guide Health Services",
+        "subtotal": 1199.95,
+        "tax": 179.99,
+        "total": 1379.94,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 9,
+            "unit_price": 16.86,
+            "amount": 151.74
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 2,
+            "unit_price": 92.92,
+            "amount": 185.84
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 9,
+            "unit_price": 11.32,
+            "amount": 101.88
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 5,
+            "unit_price": 90.97,
+            "amount": 454.85
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 6,
+            "unit_price": 50.94,
+            "amount": 305.64
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "unseen_layout_002.pdf": {
+    "kind": "pdf_unseen_layout",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01023",
+        "invoice_date": "2025-03-19",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 2731.66,
+        "tax": 204.87,
+        "total": 2936.53,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 12,
+            "unit_price": 12.08,
+            "amount": 144.96
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 14,
+            "unit_price": 4.38,
+            "amount": 61.32
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 12,
+            "unit_price": 56.46,
+            "amount": 677.52
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 2,
+            "unit_price": 70.45,
+            "amount": 140.9
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 8,
+            "unit_price": 213.37,
+            "amount": 1706.96
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "unseen_layout_003.pdf": {
+    "kind": "pdf_unseen_layout",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01024",
+        "invoice_date": "2025-06-08",
+        "supplier_name": "Delta Packaging Co",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 496.92,
+        "tax": 37.27,
+        "total": 534.19,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 6,
+            "unit_price": 69.66,
+            "amount": 417.96
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 6,
+            "unit_price": 13.16,
+            "amount": 78.96
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "unseen_layout_004.pdf": {
+    "kind": "pdf_unseen_layout",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01025",
+        "invoice_date": "2025-06-13",
+        "supplier_name": "Globex Logistics GmbH",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 2476.8,
+        "tax": 495.36,
+        "total": 2972.16,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 2,
+            "unit_price": 200.2,
+            "amount": 400.4
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 7,
+            "unit_price": 234.32,
+            "amount": 1640.24
+          },
+          {
+            "description": "Thermometer digital",
+            "quantity": 12,
+            "unit_price": 9.66,
+            "amount": 115.92
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 8,
+            "unit_price": 40.03,
+            "amount": 320.24
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "unseen_layout_005.pdf": {
+    "kind": "pdf_unseen_layout",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01026",
+        "invoice_date": "2025-10-13",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Lakeside Pharmacy",
+        "subtotal": 3554.53,
+        "tax": 266.59,
+        "total": 3821.12,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting hours",
+            "quantity": 17,
+            "unit_price": 71.97,
+            "amount": 1223.49
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 18,
+            "unit_price": 126.36,
+            "amount": 2274.48
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 4,
+            "unit_price": 14.14,
+            "amount": 56.56
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "unseen_layout_006.pdf": {
+    "kind": "pdf_unseen_layout",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01027",
+        "invoice_date": "2025-04-22",
+        "supplier_name": "Globex Logistics GmbH",
+        "customer_name": "City Care Center",
+        "subtotal": 1648.38,
+        "tax": 247.26,
+        "total": 1895.64,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting hours",
+            "quantity": 11,
+            "unit_price": 74.91,
+            "amount": 824.01
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 4,
+            "unit_price": 4.93,
+            "amount": 19.72
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 7,
+            "unit_price": 112.93,
+            "amount": 790.51
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 14,
+            "unit_price": 1.01,
+            "amount": 14.14
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "unseen_layout_007.pdf": {
+    "kind": "pdf_unseen_layout",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01028",
+        "invoice_date": "2025-03-13",
+        "supplier_name": "Green Leaf Foods",
+        "customer_name": "Lakeside Pharmacy",
+        "subtotal": 2166.47,
+        "tax": 108.32,
+        "total": 2274.79,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Consulting hours",
+            "quantity": 4,
+            "unit_price": 97.58,
+            "amount": 390.32
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 17,
+            "unit_price": 35.82,
+            "amount": 608.94
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 11,
+            "unit_price": 22.07,
+            "amount": 242.77
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 18,
+            "unit_price": 29.46,
+            "amount": 530.28
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 13,
+            "unit_price": 30.32,
+            "amount": 394.16
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "batch_multi_invoice.pdf": {
+    "kind": "pdf_multi",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01029",
+        "invoice_date": "2026-07-16",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 3428.4,
+        "tax": 171.42,
+        "total": 3599.82,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 7,
+            "unit_price": 40.05,
+            "amount": 280.35
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 20,
+            "unit_price": 148.92,
+            "amount": 2978.4
+          },
+          {
+            "description": "Thermometer digital",
+            "quantity": 15,
+            "unit_price": 11.31,
+            "amount": 169.65
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01030",
+        "invoice_date": "2025-03-28",
+        "supplier_name": "Green Leaf Foods",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 3491.62,
+        "tax": 698.32,
+        "total": 4189.94,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 20,
+            "unit_price": 30.08,
+            "amount": 601.6
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 8,
+            "unit_price": 174.19,
+            "amount": 1393.52
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 7,
+            "unit_price": 140.63,
+            "amount": 984.41
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 8,
+            "unit_price": 14.89,
+            "amount": 119.12
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 3,
+            "unit_price": 130.99,
+            "amount": 392.97
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01031",
+        "invoice_date": "2026-05-22",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 762.6,
+        "tax": 38.13,
+        "total": 800.73,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 1,
+            "unit_price": 6.68,
+            "amount": 6.68
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 4,
+            "unit_price": 188.98,
+            "amount": 755.92
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01032",
+        "invoice_date": "2026-07-25",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "City Care Center",
+        "subtotal": 78.1,
+        "tax": 15.62,
+        "total": 93.72,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 5,
+            "unit_price": 15.62,
+            "amount": 78.1
+          }
+        ],
+        "expected_errors": [
+          "DUPLICATE_INVOICE"
+        ]
+      },
+      {
+        "invoice_number": "INV-2026-01033",
+        "invoice_date": "2026-06-01",
+        "supplier_name": "Globex Logistics GmbH",
+        "customer_name": "Lakeside Pharmacy",
+        "subtotal": 2784.79,
+        "tax": 208.86,
+        "total": 2993.65,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 6,
+            "unit_price": 14.92,
+            "amount": 89.52
+          },
+          {
+            "description": "Thermometer digital",
+            "quantity": 15,
+            "unit_price": 9.11,
+            "amount": 136.65
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 9,
+            "unit_price": 227.21,
+            "amount": 2044.89
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 16,
+            "unit_price": 6.13,
+            "amount": 98.08
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 15,
+            "unit_price": 27.71,
+            "amount": 415.65
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01034",
+        "invoice_date": "2025-11-24",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 23.45,
+        "tax": 4.69,
+        "total": 28.14,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 5,
+            "unit_price": 4.69,
+            "amount": 23.45
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01035",
+        "invoice_date": "2026-03-01",
+        "supplier_name": "Green Leaf Foods",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 3898.45,
+        "tax": 0.0,
+        "total": 3898.45,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 15,
+            "unit_price": 5.08,
+            "amount": 76.2
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 14,
+            "unit_price": 174.53,
+            "amount": 2443.42
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 19,
+            "unit_price": 72.57,
+            "amount": 1378.83
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01036",
+        "invoice_date": "2025-01-07",
+        "supplier_name": "Blue River Consulting",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 3125.43,
+        "tax": 156.27,
+        "total": 3281.7,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 13,
+            "unit_price": 68.41,
+            "amount": 889.33
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 14,
+            "unit_price": 155.35,
+            "amount": 2174.9
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 18,
+            "unit_price": 3.4,
+            "amount": 61.2
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01037",
+        "invoice_date": "2026-03-23",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 330.77,
+        "tax": 33.08,
+        "total": 363.85,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Delivery charge",
+            "quantity": 11,
+            "unit_price": 30.07,
+            "amount": 330.77
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01038",
+        "invoice_date": "2026-07-01",
+        "supplier_name": "Sunrise Medical Equipment",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 3146.48,
+        "tax": 235.99,
+        "total": 3382.47,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop docking station",
+            "quantity": 19,
+            "unit_price": 149.67,
+            "amount": 2843.73
+          },
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 14,
+            "unit_price": 5.95,
+            "amount": 83.3
+          },
+          {
+            "description": "Thermometer digital",
+            "quantity": 6,
+            "unit_price": 6.6,
+            "amount": 39.6
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 11,
+            "unit_price": 16.35,
+            "amount": 179.85
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01039",
+        "invoice_date": "2026-03-08",
+        "supplier_name": "Sunrise Medical Equipment",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 14.99,
+        "tax": 0.0,
+        "total": 14.99,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 1,
+            "unit_price": 14.99,
+            "amount": 14.99
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01040",
+        "invoice_date": "2025-02-11",
+        "supplier_name": "Green Leaf Foods",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 1138.49,
+        "tax": 0.0,
+        "total": 1138.49,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Wheelchair standard",
+            "quantity": 1,
+            "unit_price": 206.99,
+            "amount": 206.99
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 5,
+            "unit_price": 186.3,
+            "amount": 931.5
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01041",
+        "invoice_date": "2025-09-20",
+        "supplier_name": "Initech Software LLC",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 3548.12,
+        "tax": 177.41,
+        "total": 3725.53,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Laptop docking station",
+            "quantity": 20,
+            "unit_price": 176.74,
+            "amount": 3534.8
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 4,
+            "unit_price": 3.33,
+            "amount": 13.32
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01042",
+        "invoice_date": "2025-01-27",
+        "supplier_name": "Acme Industrial Supplies Ltd",
+        "customer_name": "City Care Center",
+        "subtotal": 1775.38,
+        "tax": 266.31,
+        "total": 2041.69,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 13,
+            "unit_price": 32.85,
+            "amount": 427.05
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 7,
+            "unit_price": 1.23,
+            "amount": 8.61
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 8,
+            "unit_price": 1.31,
+            "amount": 10.48
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 10,
+            "unit_price": 68.26,
+            "amount": 682.6
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 4,
+            "unit_price": 161.66,
+            "amount": 646.64
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01043",
+        "invoice_date": "2026-03-15",
+        "supplier_name": "Blue River Consulting",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 33.66,
+        "tax": 3.37,
+        "total": 37.03,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 11,
+            "unit_price": 3.06,
+            "amount": 33.66
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01044",
+        "invoice_date": "2026-01-06",
+        "supplier_name": "Blue River Consulting",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 4108.21,
+        "tax": 205.41,
+        "total": 4313.62,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 14,
+            "unit_price": 4.53,
+            "amount": 63.42
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 9,
+            "unit_price": 6.08,
+            "amount": 54.72
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 16,
+            "unit_price": 5.32,
+            "amount": 85.12
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 19,
+            "unit_price": 117.58,
+            "amount": 2234.02
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 8,
+            "unit_price": 196.3,
+            "amount": 1570.4
+          },
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 9,
+            "unit_price": 11.17,
+            "amount": 100.53
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01045",
+        "invoice_date": "2025-01-30",
+        "supplier_name": "Globex Logistics GmbH",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 1742.3,
+        "tax": 261.34,
+        "total": 2003.64,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 16,
+            "unit_price": 4.64,
+            "amount": 74.24
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 9,
+            "unit_price": 45.32,
+            "amount": 407.88
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 9,
+            "unit_price": 140.02,
+            "amount": 1260.18
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01046",
+        "invoice_date": "2026-02-21",
+        "supplier_name": "Sunrise Medical Equipment",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 2826.14,
+        "tax": 423.92,
+        "total": 3250.06,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 8,
+            "unit_price": 61.08,
+            "amount": 488.64
+          },
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 16,
+            "unit_price": 35.17,
+            "amount": 562.72
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 3,
+            "unit_price": 10.06,
+            "amount": 30.18
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 8,
+            "unit_price": 19.19,
+            "amount": 153.52
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 12,
+            "unit_price": 132.59,
+            "amount": 1591.08
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01047",
+        "invoice_date": "2025-12-05",
+        "supplier_name": "Globex Logistics GmbH",
+        "customer_name": "Lakeside Pharmacy",
+        "subtotal": 4072.83,
+        "tax": 0.0,
+        "total": 4072.83,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 9,
+            "unit_price": 9.68,
+            "amount": 87.12
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 4,
+            "unit_price": 220.98,
+            "amount": 883.92
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 4,
+            "unit_price": 99.43,
+            "amount": 397.72
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 6,
+            "unit_price": 38.62,
+            "amount": 231.72
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 16,
+            "unit_price": 1.83,
+            "amount": 29.28
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 17,
+            "unit_price": 143.71,
+            "amount": 2443.07
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01048",
+        "invoice_date": "2026-01-05",
+        "supplier_name": "Northwind Traders Inc",
+        "customer_name": "Care Guide Health Services",
+        "subtotal": 198.31,
+        "tax": 19.83,
+        "total": 218.14,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 18,
+            "unit_price": 8.89,
+            "amount": 160.02
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 2,
+            "unit_price": 11.87,
+            "amount": 23.74
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 5,
+            "unit_price": 2.91,
+            "amount": 14.55
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01049",
+        "invoice_date": "2025-10-19",
+        "supplier_name": "Acme Industrial Supplies Ltd",
+        "customer_name": "Metro General Hospital",
+        "subtotal": 480.62,
+        "tax": 96.12,
+        "total": 576.74,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 11,
+            "unit_price": 8.21,
+            "amount": 90.31
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 9,
+            "unit_price": 14.59,
+            "amount": 131.31
+          },
+          {
+            "description": "Thermometer digital",
+            "quantity": 4,
+            "unit_price": 15.87,
+            "amount": 63.48
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 16,
+            "unit_price": 12.22,
+            "amount": 195.52
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01050",
+        "invoice_date": "2026-07-31",
+        "supplier_name": "Green Leaf Foods",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 792.52,
+        "tax": 79.25,
+        "total": 871.77,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Wheelchair standard",
+            "quantity": 4,
+            "unit_price": 198.13,
+            "amount": 792.52
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01051",
+        "invoice_date": "2026-01-25",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 3821.88,
+        "tax": 0.0,
+        "total": 3821.88,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 19,
+            "unit_price": 59.65,
+            "amount": 1133.35
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 19,
+            "unit_price": 46.74,
+            "amount": 888.06
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 4,
+            "unit_price": 175.28,
+            "amount": 701.12
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 7,
+            "unit_price": 157.05,
+            "amount": 1099.35
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01052",
+        "invoice_date": "2026-07-20",
+        "supplier_name": "Initech Software LLC",
+        "customer_name": "Lakeside Pharmacy",
+        "subtotal": 2015.46,
+        "tax": 100.77,
+        "total": 2116.23,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 14,
+            "unit_price": 11.15,
+            "amount": 156.1
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 16,
+            "unit_price": 116.21,
+            "amount": 1859.36
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01053",
+        "invoice_date": "2025-03-14",
+        "supplier_name": "Northwind Traders Inc",
+        "customer_name": "Care Guide Health Services",
+        "subtotal": 4276.13,
+        "tax": 213.81,
+        "total": 4489.94,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 19,
+            "unit_price": 59.75,
+            "amount": 1135.25
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 14,
+            "unit_price": 136.07,
+            "amount": 1904.98
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 5,
+            "unit_price": 247.18,
+            "amount": 1235.9
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01032",
+        "invoice_date": "2026-07-25",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "City Care Center",
+        "subtotal": 78.1,
+        "tax": 15.62,
+        "total": 93.72,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 5,
+            "unit_price": 15.62,
+            "amount": 78.1
+          }
+        ],
+        "expected_errors": [
+          "DUPLICATE_INVOICE"
+        ]
+      }
+    ]
+  },
+  "scanned_000.pdf": {
+    "kind": "pdf_scanned_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01054",
+        "invoice_date": "2025-11-11",
+        "supplier_name": "Northwind Traders Inc",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 5284.05,
+        "tax": 0.0,
+        "total": 5284.05,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 19,
+            "unit_price": 208.97,
+            "amount": 3970.43
+          },
+          {
+            "description": "Thermometer digital",
+            "quantity": 4,
+            "unit_price": 11.62,
+            "amount": 46.48
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 13,
+            "unit_price": 57.99,
+            "amount": 753.87
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 18,
+            "unit_price": 5.47,
+            "amount": 98.46
+          },
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 20,
+            "unit_price": 5.28,
+            "amount": 105.6
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 11,
+            "unit_price": 28.11,
+            "amount": 309.21
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "scanned_001.pdf": {
+    "kind": "pdf_scanned_degraded",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01055",
+        "invoice_date": "2025-01-22",
+        "supplier_name": "Northwind Traders Inc",
+        "customer_name": "Metro General Hospital",
+        "subtotal": 4593.45,
+        "tax": 344.51,
+        "total": 4937.96,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 6,
+            "unit_price": 11.29,
+            "amount": 67.74
+          },
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 15,
+            "unit_price": 56.22,
+            "amount": 843.3
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 19,
+            "unit_price": 5.31,
+            "amount": 100.89
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 16,
+            "unit_price": 215.67,
+            "amount": 3450.72
+          },
+          {
+            "description": "Thermometer digital",
+            "quantity": 12,
+            "unit_price": 10.9,
+            "amount": 130.8
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "scanned_002.pdf": {
+    "kind": "pdf_scanned_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01056",
+        "invoice_date": "2025-10-23",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "City Care Center",
+        "subtotal": 1593.04,
+        "tax": 79.65,
+        "total": 1672.69,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 15,
+            "unit_price": 8.62,
+            "amount": 129.3
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 11,
+            "unit_price": 29.06,
+            "amount": 319.66
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 13,
+            "unit_price": 68.92,
+            "amount": 895.96
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 1,
+            "unit_price": 172.07,
+            "amount": 172.07
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 15,
+            "unit_price": 5.07,
+            "amount": 76.05
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "scanned_003.pdf": {
+    "kind": "pdf_scanned_degraded",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01057",
+        "invoice_date": "2026-05-26",
+        "supplier_name": "Blue River Consulting",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 1772.01,
+        "tax": 132.9,
+        "total": 1904.91,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Wheelchair standard",
+            "quantity": 9,
+            "unit_price": 196.89,
+            "amount": 1772.01
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "scanned_004.pdf": {
+    "kind": "pdf_scanned_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01058",
+        "invoice_date": "2025-09-03",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 275.81,
+        "tax": 55.16,
+        "total": 330.97,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 1,
+            "unit_price": 5.76,
+            "amount": 5.76
+          },
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 8,
+            "unit_price": 11.95,
+            "amount": 95.6
+          },
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 15,
+            "unit_price": 11.63,
+            "amount": 174.45
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "scanned_005.pdf": {
+    "kind": "pdf_scanned_degraded",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01059",
+        "invoice_date": "2026-06-06",
+        "supplier_name": "Delta Packaging Co",
+        "customer_name": "City Care Center",
+        "subtotal": 6733.6,
+        "tax": 505.02,
+        "total": 7238.62,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 16,
+            "unit_price": 217.23,
+            "amount": 3475.68
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 15,
+            "unit_price": 197.18,
+            "amount": 2957.7
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 7,
+            "unit_price": 37.66,
+            "amount": 263.62
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 5,
+            "unit_price": 7.32,
+            "amount": 36.6
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "scanned_006.pdf": {
+    "kind": "pdf_scanned_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01060",
+        "invoice_date": "2025-10-17",
+        "supplier_name": "Green Leaf Foods",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 6808.06,
+        "tax": 340.4,
+        "total": 7148.46,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Laptop docking station",
+            "quantity": 16,
+            "unit_price": 167.87,
+            "amount": 2685.92
+          },
+          {
+            "description": "Thermometer digital",
+            "quantity": 18,
+            "unit_price": 11.81,
+            "amount": 212.58
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 18,
+            "unit_price": 101.03,
+            "amount": 1818.54
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 15,
+            "unit_price": 37.99,
+            "amount": 569.85
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 7,
+            "unit_price": 217.31,
+            "amount": 1521.17
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "scanned_007.pdf": {
+    "kind": "pdf_scanned_degraded",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01061",
+        "invoice_date": "2026-02-25",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "City Care Center",
+        "subtotal": 852.18,
+        "tax": 0.0,
+        "total": 852.18,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Bandage roll",
+            "quantity": 16,
+            "unit_price": 3.12,
+            "amount": 49.92
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 13,
+            "unit_price": 47.37,
+            "amount": 615.81
+          },
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 5,
+            "unit_price": 37.29,
+            "amount": 186.45
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "scanned_008.pdf": {
+    "kind": "pdf_scanned_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01062",
+        "invoice_date": "2025-04-13",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 591.71,
+        "tax": 44.38,
+        "total": 636.09,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 5,
+            "unit_price": 10.87,
+            "amount": 54.35
+          },
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 5,
+            "unit_price": 18.37,
+            "amount": 91.85
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 9,
+            "unit_price": 45.24,
+            "amount": 407.16
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 13,
+            "unit_price": 2.95,
+            "amount": 38.35
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "scanned_009.pdf": {
+    "kind": "pdf_scanned_degraded",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01063",
+        "invoice_date": "2026-05-15",
+        "supplier_name": "Initech Software LLC",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 333.39,
+        "tax": 66.68,
+        "total": 400.07,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Laptop docking station",
+            "quantity": 3,
+            "unit_price": 111.13,
+            "amount": 333.39
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_000.png": {
+    "kind": "image_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01064",
+        "invoice_date": "2025-04-13",
+        "supplier_name": "Sunrise Medical Equipment",
+        "customer_name": "City Care Center",
+        "subtotal": 186.37,
+        "tax": 13.98,
+        "total": 200.35,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Bandage roll",
+            "quantity": 10,
+            "unit_price": 3.71,
+            "amount": 37.1
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 11,
+            "unit_price": 13.57,
+            "amount": 149.27
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_001.jpg": {
+    "kind": "image_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01065",
+        "invoice_date": "2025-05-30",
+        "supplier_name": "Blue River Consulting",
+        "customer_name": "Lakeside Pharmacy",
+        "subtotal": 6508.58,
+        "tax": 488.14,
+        "total": 6996.72,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Delivery charge",
+            "quantity": 19,
+            "unit_price": 30.45,
+            "amount": 578.55
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 6,
+            "unit_price": 4.53,
+            "amount": 27.18
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 13,
+            "unit_price": 145.77,
+            "amount": 1895.01
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 16,
+            "unit_price": 247.8,
+            "amount": 3964.8
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 8,
+            "unit_price": 5.38,
+            "amount": 43.04
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_002.tiff": {
+    "kind": "image_degraded",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01066",
+        "invoice_date": "2026-04-22",
+        "supplier_name": "Initech Software LLC",
+        "customer_name": "Care Guide Health Services",
+        "subtotal": 3781.65,
+        "tax": 283.62,
+        "total": 4065.27,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 6,
+            "unit_price": 3.37,
+            "amount": 20.22
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 19,
+            "unit_price": 63.93,
+            "amount": 1214.67
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 9,
+            "unit_price": 23.71,
+            "amount": 213.39
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 7,
+            "unit_price": 59.98,
+            "amount": 419.86
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 16,
+            "unit_price": 94.93,
+            "amount": 1518.88
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 19,
+            "unit_price": 20.77,
+            "amount": 394.63
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_003.png": {
+    "kind": "image_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01067",
+        "invoice_date": "2025-02-20",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 6546.99,
+        "tax": 1309.4,
+        "total": 7856.39,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 10,
+            "unit_price": 15.31,
+            "amount": 153.1
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 20,
+            "unit_price": 232.27,
+            "amount": 4645.4
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 7,
+            "unit_price": 206.92,
+            "amount": 1448.44
+          },
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 5,
+            "unit_price": 43.27,
+            "amount": 216.35
+          },
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 2,
+            "unit_price": 28.9,
+            "amount": 57.8
+          },
+          {
+            "description": "Thermometer digital",
+            "quantity": 2,
+            "unit_price": 12.95,
+            "amount": 25.9
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_004.jpg": {
+    "kind": "image_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01068",
+        "invoice_date": "2025-12-01",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Lakeside Pharmacy",
+        "subtotal": 2512.93,
+        "tax": 188.47,
+        "total": 2701.4,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Wheelchair standard",
+            "quantity": 5,
+            "unit_price": 230.11,
+            "amount": 1150.55
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 17,
+            "unit_price": 80.14,
+            "amount": 1362.38
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_005.tiff": {
+    "kind": "image_degraded",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01069",
+        "invoice_date": "2025-10-30",
+        "supplier_name": "Delta Packaging Co",
+        "customer_name": "City Care Center",
+        "subtotal": 23.07,
+        "tax": 1.15,
+        "total": 24.22,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 3,
+            "unit_price": 7.69,
+            "amount": 23.07
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_006.png": {
+    "kind": "image_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01070",
+        "invoice_date": "2025-09-28",
+        "supplier_name": "Initech Software LLC",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 168.84,
+        "tax": 33.77,
+        "total": 202.61,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 12,
+            "unit_price": 14.07,
+            "amount": 168.84
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_007.jpg": {
+    "kind": "image_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01071",
+        "invoice_date": "2025-04-21",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Care Guide Health Services",
+        "subtotal": 1131.96,
+        "tax": 0.0,
+        "total": 1131.96,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 20,
+            "unit_price": 14.19,
+            "amount": 283.8
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 11,
+            "unit_price": 7.58,
+            "amount": 83.38
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 3,
+            "unit_price": 208.96,
+            "amount": 626.88
+          },
+          {
+            "description": "Thermometer digital",
+            "quantity": 10,
+            "unit_price": 13.79,
+            "amount": 137.9
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_008.tiff": {
+    "kind": "image_degraded",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01072",
+        "invoice_date": "2025-11-08",
+        "supplier_name": "Delta Packaging Co",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 89.68,
+        "tax": 4.48,
+        "total": 94.16,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 8,
+            "unit_price": 11.21,
+            "amount": 89.68
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_009.png": {
+    "kind": "image_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01073",
+        "invoice_date": "2026-07-08",
+        "supplier_name": "Sunrise Medical Equipment",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 5503.74,
+        "tax": 275.19,
+        "total": 5778.93,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Bandage roll",
+            "quantity": 5,
+            "unit_price": 3.66,
+            "amount": 18.3
+          },
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 4,
+            "unit_price": 52.52,
+            "amount": 210.08
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 14,
+            "unit_price": 174.51,
+            "amount": 2443.14
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 2,
+            "unit_price": 49.16,
+            "amount": 98.32
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 15,
+            "unit_price": 182.26,
+            "amount": 2733.9
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_010.jpg": {
+    "kind": "image_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01074",
+        "invoice_date": "2026-07-12",
+        "supplier_name": "Blue River Consulting",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 141.21,
+        "tax": 0.0,
+        "total": 141.21,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Delivery charge",
+            "quantity": 9,
+            "unit_price": 15.69,
+            "amount": 141.21
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_011.tiff": {
+    "kind": "image_degraded",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01075",
+        "invoice_date": "2025-01-22",
+        "supplier_name": "Sunrise Medical Equipment",
+        "customer_name": "Metro General Hospital",
+        "subtotal": 1900.92,
+        "tax": 95.05,
+        "total": 1995.97,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Wheelchair standard",
+            "quantity": 5,
+            "unit_price": 230.18,
+            "amount": 1150.9
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 3,
+            "unit_price": 236.17,
+            "amount": 708.51
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 7,
+            "unit_price": 5.93,
+            "amount": 41.51
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_012.png": {
+    "kind": "image_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01076",
+        "invoice_date": "2025-05-29",
+        "supplier_name": "Northwind Traders Inc",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 1105.71,
+        "tax": 221.14,
+        "total": 1326.85,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 6,
+            "unit_price": 28.85,
+            "amount": 173.1
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 1,
+            "unit_price": 98.45,
+            "amount": 98.45
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 8,
+            "unit_price": 87.11,
+            "amount": 696.88
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 6,
+            "unit_price": 9.86,
+            "amount": 59.16
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 14,
+            "unit_price": 5.58,
+            "amount": 78.12
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_013.jpg": {
+    "kind": "image_clean",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01077",
+        "invoice_date": "2026-01-06",
+        "supplier_name": "Blue River Consulting",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 2679.06,
+        "tax": 0.0,
+        "total": 2679.06,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 15,
+            "unit_price": 8.53,
+            "amount": 127.95
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 2,
+            "unit_price": 155.45,
+            "amount": 310.9
+          },
+          {
+            "description": "Office chair ergonomic",
+            "quantity": 17,
+            "unit_price": 122.23,
+            "amount": 2077.91
+          },
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 1,
+            "unit_price": 17.74,
+            "amount": 17.74
+          },
+          {
+            "description": "Thermometer digital",
+            "quantity": 13,
+            "unit_price": 11.12,
+            "amount": 144.56
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_014.tiff": {
+    "kind": "image_degraded",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01078",
+        "invoice_date": "2025-03-24",
+        "supplier_name": "Northwind Traders Inc",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 5652.92,
+        "tax": 1130.58,
+        "total": 6783.5,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 3,
+            "unit_price": 4.38,
+            "amount": 13.14
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 19,
+            "unit_price": 139.35,
+            "amount": 2647.65
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 13,
+            "unit_price": 119.57,
+            "amount": 1554.41
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 10,
+            "unit_price": 5.27,
+            "amount": 52.7
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 14,
+            "unit_price": 98.93,
+            "amount": 1385.02
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "image_multipage.tiff": {
+    "kind": "image_multipage",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01079",
+        "invoice_date": "2026-02-28",
+        "supplier_name": "Northwind Traders Inc",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 2345.34,
+        "tax": 0.0,
+        "total": 2345.34,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Delivery charge",
+            "quantity": 14,
+            "unit_price": 31.89,
+            "amount": 446.46
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 14,
+            "unit_price": 65.0,
+            "amount": 910.0
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 12,
+            "unit_price": 58.38,
+            "amount": 700.56
+          },
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 16,
+            "unit_price": 18.02,
+            "amount": 288.32
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01080",
+        "invoice_date": "2026-01-17",
+        "supplier_name": "Initech Software LLC",
+        "customer_name": "City Care Center",
+        "subtotal": 1758.33,
+        "tax": 263.75,
+        "total": 2022.08,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 19,
+            "unit_price": 14.7,
+            "amount": 279.3
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 11,
+            "unit_price": 6.35,
+            "amount": 69.85
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 12,
+            "unit_price": 36.21,
+            "amount": 434.52
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 14,
+            "unit_price": 69.06,
+            "amount": 966.84
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 2,
+            "unit_price": 3.91,
+            "amount": 7.82
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "ledger_2025.xlsx": {
+    "kind": "xlsx",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01081",
+        "invoice_date": "2026-08-15",
+        "supplier_name": "Northwind Traders Inc",
+        "customer_name": "Lakeside Pharmacy",
+        "subtotal": 205.76,
+        "tax": 15.43,
+        "total": 221.19,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 16,
+            "unit_price": 4.67,
+            "amount": 74.72
+          },
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 12,
+            "unit_price": 10.92,
+            "amount": 131.04
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01082",
+        "invoice_date": "2025-08-20",
+        "supplier_name": "Green Leaf Foods",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 2217.15,
+        "tax": 110.86,
+        "total": 2328.01,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 20,
+            "unit_price": 57.61,
+            "amount": 1152.2
+          },
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 18,
+            "unit_price": 16.18,
+            "amount": 291.24
+          },
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 9,
+            "unit_price": 16.3,
+            "amount": 146.7
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 10,
+            "unit_price": 57.25,
+            "amount": 572.5
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 1,
+            "unit_price": 54.51,
+            "amount": 54.51
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01083",
+        "invoice_date": "2025-05-26",
+        "supplier_name": "Blue River Consulting",
+        "customer_name": "City Care Center",
+        "subtotal": 28.05,
+        "tax": 2.81,
+        "total": 30.86,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Bandage roll",
+            "quantity": 17,
+            "unit_price": 1.65,
+            "amount": 28.05
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01084",
+        "invoice_date": "2026-01-14",
+        "supplier_name": "Sunrise Medical Equipment",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 3321.61,
+        "tax": 0.0,
+        "total": 3321.61,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Consulting hours",
+            "quantity": 19,
+            "unit_price": 87.7,
+            "amount": 1666.3
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 5,
+            "unit_price": 9.1,
+            "amount": 45.5
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 2,
+            "unit_price": 150.66,
+            "amount": 301.32
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 15,
+            "unit_price": 48.17,
+            "amount": 722.55
+          },
+          {
+            "description": "Thermometer digital",
+            "quantity": 20,
+            "unit_price": 11.3,
+            "amount": 226.0
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 7,
+            "unit_price": 51.42,
+            "amount": 359.94
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01085",
+        "invoice_date": "2025-10-18",
+        "supplier_name": "Sunrise Medical Equipment",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 3110.55,
+        "tax": 233.29,
+        "total": 3343.84,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 10,
+            "unit_price": 3.23,
+            "amount": 32.3
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 20,
+            "unit_price": 11.64,
+            "amount": 232.8
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 10,
+            "unit_price": 252.35,
+            "amount": 2523.5
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 5,
+            "unit_price": 64.39,
+            "amount": 321.95
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01086",
+        "invoice_date": "2026-05-25",
+        "supplier_name": "Sunrise Medical Equipment",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 3442.54,
+        "tax": 688.51,
+        "total": 4131.05,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 13,
+            "unit_price": 5.6,
+            "amount": 72.8
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 17,
+            "unit_price": 198.22,
+            "amount": 3369.74
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01001",
+        "invoice_date": "2025-04-25",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 3819.93,
+        "tax": 763.99,
+        "total": 4583.92,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 8,
+            "unit_price": 32.81,
+            "amount": 262.48
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 4,
+            "unit_price": 3.03,
+            "amount": 12.12
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 3,
+            "unit_price": 5.95,
+            "amount": 17.85
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 1,
+            "unit_price": 8.66,
+            "amount": 8.66
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 17,
+            "unit_price": 204.28,
+            "amount": 3472.76
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 7,
+            "unit_price": 6.58,
+            "amount": 46.06
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01002",
+        "invoice_date": "2026-04-05",
+        "supplier_name": "Northwind Traders Inc",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 182.52,
+        "tax": 13.69,
+        "total": 246.21,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 1,
+            "unit_price": 64.15,
+            "amount": 64.15
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 14,
+            "unit_price": 5.02,
+            "amount": 70.28
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 7,
+            "unit_price": 6.87,
+            "amount": 48.09
+          }
+        ],
+        "expected_errors": [
+          "TOTAL_MISMATCH"
+        ]
+      },
+      {
+        "invoice_number": "INV-2026-01003",
+        "invoice_date": "2025-04-10",
+        "supplier_name": "Green Leaf Foods",
+        "customer_name": "City Care Center",
+        "subtotal": 1582.59,
+        "tax": 316.52,
+        "total": 1899.11,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Laptop docking station",
+            "quantity": 9,
+            "unit_price": 162.64,
+            "amount": 1463.76
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 15,
+            "unit_price": 2.61,
+            "amount": 39.15
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 3,
+            "unit_price": 26.56,
+            "amount": 79.68
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01004",
+        "invoice_date": "2025-07-16",
+        "supplier_name": "Globex Logistics GmbH",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 398.32,
+        "tax": 0.0,
+        "total": 423.82,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 8,
+            "unit_price": 49.79,
+            "amount": 398.32
+          }
+        ],
+        "expected_errors": [
+          "TOTAL_MISMATCH"
+        ]
+      },
+      {
+        "invoice_number": "INV-2026-01005",
+        "invoice_date": "2026-04-10",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 820.08,
+        "tax": 41.0,
+        "total": 911.08,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Consulting hours",
+            "quantity": 12,
+            "unit_price": 56.76,
+            "amount": 681.12
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 3,
+            "unit_price": 46.32,
+            "amount": 138.96
+          }
+        ],
+        "expected_errors": [
+          "TOTAL_MISMATCH"
+        ]
+      },
+      {
+        "invoice_number": "INV-2025-01006",
+        "invoice_date": "2026-04-19",
+        "supplier_name": "Globex Logistics GmbH",
+        "customer_name": "City Care Center",
+        "subtotal": 683.39,
+        "tax": 0.0,
+        "total": 683.39,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Cloud backup subscription",
+            "quantity": 18,
+            "unit_price": 24.88,
+            "amount": 447.84
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 2,
+            "unit_price": 58.32,
+            "amount": 116.64
+          },
+          {
+            "description": "Nitrile gloves (box of 100)",
+            "quantity": 11,
+            "unit_price": 10.81,
+            "amount": 118.91
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01007",
+        "invoice_date": "2026-05-27",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 5431.89,
+        "tax": 271.59,
+        "total": 5703.48,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Thermometer digital",
+            "quantity": 5,
+            "unit_price": 9.18,
+            "amount": 45.9
+          },
+          {
+            "description": "Wheelchair standard",
+            "quantity": 18,
+            "unit_price": 195.46,
+            "amount": 3518.28
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 19,
+            "unit_price": 2.29,
+            "amount": 43.51
+          },
+          {
+            "description": "Laptop docking station",
+            "quantity": 13,
+            "unit_price": 122.58,
+            "amount": 1593.54
+          },
+          {
+            "description": "Printer paper A4 ream",
+            "quantity": 17,
+            "unit_price": 5.48,
+            "amount": 93.16
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 2,
+            "unit_price": 68.75,
+            "amount": 137.5
+          }
+        ],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01008",
+        "invoice_date": "2025-03-07",
+        "supplier_name": "Bengal Office Solutions",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 2640.6,
+        "tax": 264.06,
+        "total": 2954.66,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Laptop docking station",
+            "quantity": 15,
+            "unit_price": 137.62,
+            "amount": 2064.3
+          },
+          {
+            "description": "Hand sanitizer 500ml",
+            "quantity": 1,
+            "unit_price": 6.4,
+            "amount": 6.4
+          },
+          {
+            "description": "Surgical masks (pack 50)",
+            "quantity": 18,
+            "unit_price": 10.26,
+            "amount": 184.68
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 11,
+            "unit_price": 35.02,
+            "amount": 385.22
+          }
+        ],
+        "expected_errors": [
+          "TOTAL_MISMATCH"
+        ]
+      },
+      {
+        "invoice_number": "INV-2026-01087",
+        "invoice_date": "2025-02-13",
+        "supplier_name": "Delta Packaging Co",
+        "customer_name": "Harbor Nursing Home",
+        "subtotal": 49.05,
+        "tax": 7.36,
+        "total": 56.41,
+        "currency": "BDT",
+        "line_items": [],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2025-01088",
+        "invoice_date": "2025-10-24",
+        "supplier_name": "Pioneer Electronics Ltd",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 2863.62,
+        "tax": 286.36,
+        "total": 3149.98,
+        "currency": "USD",
+        "line_items": [],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01089",
+        "invoice_date": "2025-11-14",
+        "supplier_name": "Sunrise Medical Equipment",
+        "customer_name": "City Care Center",
+        "subtotal": 432.18,
+        "tax": 21.61,
+        "total": 453.79,
+        "currency": "GBP",
+        "line_items": [],
+        "expected_errors": []
+      }
+    ],
+    "cross_mismatches": {
+      "INV-2025-01002": [
+        "total"
+      ],
+      "INV-2026-01005": [
+        "total"
+      ],
+      "INV-2025-01008": [
+        "total"
+      ]
+    }
+  },
+  "ledger_legacy.xls": {
+    "kind": "xls",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01090",
+        "invoice_date": "2025-08-30",
+        "supplier_name": "Blue River Consulting",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 231.08,
+        "tax": 46.22,
+        "total": 277.3,
+        "currency": "USD",
+        "line_items": [],
+        "expected_errors": []
+      },
+      {
+        "invoice_number": "INV-2026-01091",
+        "invoice_date": "2026-08-17",
+        "supplier_name": "Initech Software LLC",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 4040.12,
+        "tax": 303.01,
+        "total": 4343.13,
+        "currency": "BDT",
+        "line_items": [],
+        "expected_errors": []
+      }
+    ]
+  },
+  "ledger_export.csv": {
+    "kind": "csv",
+    "invoices": [
+      {
+        "invoice_number": "INV-2025-01092",
+        "invoice_date": "2026-06-04",
+        "supplier_name": "Acme Industrial Supplies Ltd",
+        "customer_name": "Hilltop Diagnostics",
+        "subtotal": 5858.81,
+        "tax": 292.94,
+        "total": 6151.75,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Laptop docking station",
+            "quantity": 18,
+            "unit_price": 175.88,
+            "amount": 3165.84
+          },
+          {
+            "description": "Bandage roll",
+            "quantity": 2,
+            "unit_price": 2.35,
+            "amount": 4.7
+          },
+          {
+            "description": "Oxygen cylinder refill",
+            "quantity": 19,
+            "unit_price": 59.33,
+            "amount": 1127.27
+          },
+          {
+            "description": "Consulting hours",
+            "quantity": 20,
+            "unit_price": 78.05,
+            "amount": 1561.0
+          }
+        ],
+        "expected_errors": []
+      }
+    ]
+  },
+  "ledger_semicolon.csv": {
+    "kind": "csv",
+    "invoices": [
+      {
+        "invoice_number": "INV-2026-01093",
+        "invoice_date": "2025-12-18",
+        "supplier_name": "Green Leaf Foods",
+        "customer_name": "Care Guide Health Services",
+        "subtotal": 2089.34,
+        "tax": 417.87,
+        "total": 2507.21,
+        "currency": "USD",
+        "line_items": [],
+        "expected_errors": []
+      }
+    ]
+  },
+  "corrupt_truncated.pdf": {
+    "kind": "corrupt",
+    "expect_failure": true,
+    "invoices": []
+  },
+  "corrupt_random.png": {
+    "kind": "corrupt",
+    "expect_failure": true,
+    "invoices": []
+  },
+  "corrupt_empty.csv": {
+    "kind": "corrupt",
+    "expect_failure": true,
+    "invoices": []
+  },
+  "corrupt_fake.pdf": {
+    "kind": "corrupt",
+    "expect_failure": true,
+    "invoices": []
+  }
+}

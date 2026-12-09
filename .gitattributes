@@ -1,0 +1,9 @@
+# Tell git these are binary files: never change line endings inside them (that would corrupt them)
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.tif  binary
+*.tiff binary
+*.xlsx binary
+*.xls  binary

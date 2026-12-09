@@ -1,0 +1,23 @@
+# Web API
+fastapi==0.165.2
+uvicorn==0.56.0
+python-multipart==0.0.34
+python-dotenv==1.2.4
+# Reading files 
+pymupdf==2.2
+pytesseract==0.3.13
+pillow==13.0.0
+pandas==3.1.2
+openpyxl==3.1.5
+python-calamine==0.10.0
+xlrd==2.0.2
+# AI extraction 
+google-genai==3.8.0
+pydantic==2.14.4
+# Semantic search 
+fastembed==0.9.1
+numpy==2.5.5
+# Tests and dataset generation 
+pytest==9.2.0
+httpx==0.29.0
+reportlab==5.1.3

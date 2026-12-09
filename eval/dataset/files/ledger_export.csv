@@ -1,0 +1,5 @@
+Invoice No,Invoice Date,Supplier,Customer,Subtotal,Tax,Total,Currency,Description,Qty,Unit Price,Amount
+INV-2025-01092,2026-06-04,Acme Industrial Supplies Ltd,Hilltop Diagnostics,5858.81,292.94,6151.75,BDT,Laptop docking station,18,175.88,3165.84
+INV-2025-01092,2026-06-04,Acme Industrial Supplies Ltd,Hilltop Diagnostics,5858.81,292.94,6151.75,BDT,Bandage roll,2,2.35,4.7
+INV-2025-01092,2026-06-04,Acme Industrial Supplies Ltd,Hilltop Diagnostics,5858.81,292.94,6151.75,BDT,Oxygen cylinder refill,19,59.33,1127.27
+INV-2025-01092,2026-06-04,Acme Industrial Supplies Ltd,Hilltop Diagnostics,5858.81,292.94,6151.75,BDT,Consulting hours,20,78.05,1561.0
