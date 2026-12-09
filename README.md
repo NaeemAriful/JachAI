@@ -99,62 +99,24 @@ financial documents, use the paid tier (or keep rules-only mode, which sends not
 
 ## Run in GitHub Codespaces (no install)
 
-Codespaces is a free cloud computer from GitHub. The app runs there, in your browser, so you don't
-need to install anything and your own PC can be off. You only need a GitHub account.
+Runs the whole app in your browser on GitHub's computers. You only need a GitHub account.
 
-**First time (about 5 minutes):**
+1. Click **Open in GitHub Codespaces** at the top of this page → **Create codespace**.
+2. Wait about 5 minutes the first time while everything installs.
+3. When the terminal shows `Uvicorn running`, open the **PORTS** tab and click the 🌐 next to **8001**.
 
-1. Open this repo on GitHub and click **Open in GitHub Codespaces** at the top of this page
-   (or the green **<> Code** button → **Codespaces** tab → **Create codespace on main**).
-2. A VS Code editor opens in the browser. The setup (`.devcontainer/setup.sh`) installs
-   Python packages, Tesseract OCR, the web page and the search model. It ends with a check:
-   ```
-   Python packages: OK
-   Tesseract: OK
-   Web page: OK
-   ```
-3. The server starts by itself (`.devcontainer/start.sh`). Wait for
-   `Uvicorn running on http://0.0.0.0:8001`.
-4. Open the app: click **Open in Browser** on the pop-up, or open the **PORTS** tab
-   (next to TERMINAL) and click the globe icon next to port **8001**.
-   The address looks like `https://<name>-8001.app.github.dev`.
+To test it, right-click a file in `eval/dataset/files` → **Download**, then drag it onto the app.
 
-**Start the app by hand** (after reopening a stopped codespace, or if it isn't running).
-In the TERMINAL:
+**Not running?** (e.g. after reopening the codespace) type this in the terminal:
 
 ```bash
 bash .devcontainer/start.sh
 ```
 
-If setup didn't finish, this script runs it first, then starts the server. Stop the server with `Ctrl+C`.
+**Done?** Stop or delete it at https://github.com/codespaces.
 
-**Try it with test files:** in the file list on the left, open `eval/dataset/files` or `samples`,
-right-click a file → **Download**, then drag it onto the upload box in the app.
-
-**Use Gemini (optional):** without a key the app runs on the regex rules only. To add one, go to
-GitHub → **Settings → Codespaces → Secrets**, add `GEMINI_API_KEY`, allow it for this repo, then restart
-the codespace. Never put the key in a file in the repo.
-
-**Get the latest code** into an existing codespace:
-
-```bash
-git pull
-bash .devcontainer/start.sh
-```
-
-**When you're done:** go to https://github.com/codespaces → **...** next to the codespace →
-**Stop** (keep it) or **Delete**. It also stops by itself after 30 minutes without use.
-Reopening a stopped codespace takes seconds; uploaded files are kept until you delete it.
-
-**If something goes wrong:**
-
-| What you see | What to do |
-|---|---|
-| `No module named uvicorn` | Setup didn't finish. Run `bash .devcontainer/start.sh` (it finishes the setup). |
-| No tab opens | **PORTS** tab → globe icon next to 8001. |
-| Port 8001 not listed | The server isn't running: run `bash .devcontainer/start.sh`. |
-| `Tesseract: MISSING` | Run `sudo apt-get install -y tesseract-ocr`. Without it, scans and photos can't be read. |
-| `address already in use` | The server is already running in another terminal; just open port 8001. |
+Optional: to use Gemini, add a `GEMINI_API_KEY` secret under GitHub → Settings → Codespaces before creating it.
+Without it, the regex rules are used.
 
 ## Run (Windows)
 
