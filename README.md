@@ -13,6 +13,8 @@ and lets you search, review and cross-check it in a web page.
 
 Submission for the Care Guide **AI Engineer Intern** assessment.
 
+**▶ Walkthrough video:** https://youtu.be/83VvibC_lTE
+
 | Assessment deliverable | Where |
 |---|---|
 | Source code | `backend/` (Python, FastAPI), `frontend/` (React) |
@@ -23,7 +25,7 @@ Submission for the Care Guide **AI Engineer Intern** assessment.
 | Tests + test results | `tests/` (run `pytest`), results in [docs/test-results.txt](docs/test-results.txt) |
 | Evaluation report with measured metrics | [eval/REPORT.md](eval/REPORT.md) |
 | AI prompts + AI-assistance disclosure | [docs/AI_DISCLOSURE.md](docs/AI_DISCLOSURE.md) |
-| Walkthrough video | *link here* |
+| Walkthrough video | [youtu.be/83VvibC_lTE](https://youtu.be/83VvibC_lTE) |
 
 ![Architecture](docs/architecture.svg)
 
@@ -37,7 +39,7 @@ Submission for the Care Guide **AI Engineer Intern** assessment.
 | 4. API + background processing | `backend/main.py`, `backend/worker.py` | Upload answers at once; worker threads process queued files from the database. |
 | 5. Database + search | `backend/database.py`, `backend/search.py` | SQLite tables (incl. processing history), keyword search (FTS5), semantic search (embeddings), cross-verification. |
 | 6. Frontend | `frontend/src/App.jsx` | Tabs: Documents, Review (correct + re-check), Search, Cross-check, Dashboard. |
-| 7. Tests + evaluation | `tests/`, `eval/run_eval.py`, `eval/big_pdf_test.py` | 48 automated tests; accuracy measured on 63 labelled files; 1000-page PDF timing. |
+| 7. Tests + evaluation | `tests/`, `eval/run_eval.py`, `eval/big_pdf_test.py` | 50 automated tests; accuracy measured on 63 labelled files; 1000-page PDF timing. |
 
 ## Results (measured on 63 labelled files / 102 invoices)
 

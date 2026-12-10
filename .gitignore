@@ -13,3 +13,4 @@ data/
 frontend/node_modules/
 frontend/dist/
 HANDOFF.md
+reset_demo.ps1
